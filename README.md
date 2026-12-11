@@ -34,6 +34,7 @@ Scripts for processing various types of data in different ways.
 |--------|-------------|
 | `compress.sh` | Archive and compress a directory on the HPC into a single .tar.gz using multi-threaded pigz. |
 | `decompress.sh` | Decompress and extract a .tar.gz archive on the HPC using multi-threaded pigz, keeping the original archive. |
+| `iq-tree.sh` | Infers an ML phylogeny from a single alignment with IQ-TREE 3, using ModelFinder to choose the best-fit model. The number of bootstrap replicates is set by the user (ultrafast or standard), with optional SH-aLRT support and outgroup rooting. |
 
 ### Short-read
 
